@@ -1,0 +1,20 @@
+{
+  "experiment": "fictional preference simulator, NOT human outcomes",
+  "learner_vs_rule": {
+    "difference": 0.13288172183218352,
+    "ci95": [
+      0.12067563734692047,
+      0.14481950026430196
+    ]
+  },
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "synthetic_people_per_seed": 70,
+  "days_per_person": 70,
+  "total_scenarios": 24500
+}
